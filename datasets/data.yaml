@@ -1,0 +1,13 @@
+train: C:/yolo12345/datasets/train/images
+val: C:/yolo12345/datasets/valid/images
+test: ../test/images
+
+nc: 8
+names: ['Beagle', 'Chihuahua', 'Corgi', 'German Shepherd', 'Golden Retriever', 'Poodle', 'Pug', 'Siberian Husky']
+
+roboflow:
+  workspace: qwertyuiop-hxwat
+  project: my-first-project01-zs5bs
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/qwertyuiop-hxwat/my-first-project01-zs5bs/dataset/1
